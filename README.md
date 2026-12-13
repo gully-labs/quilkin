@@ -1,25 +1,20 @@
-<!-- gully-header:start -->
-<p align="center">
-  <a href="https://gullystudio.xyz">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/gullystudio-logo-transparent.png">
-      <img alt="Gully Studio" src=".github/assets/gullystudio-logo-on-dark-2400x1000.png" width="360">
-    </picture>
-  </a>
-</p>
-
-<p align="center"><b>Web3 Gaming Studio &amp; Ad Network. Unity 3D games on Gully Chain.</b></p>
-
-<p align="center">UDP proxy for Gully Studio game servers.</p>
+<!-- gully-header:start (generated: gully-labs/.github brand/readme, do not edit by hand) -->
+<a href="https://gullystudio.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/quilkin-dark-narrow.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/quilkin-light-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/quilkin-dark.svg">
+    <img alt="Gully Studio: quilkin. UDP proxy for game servers. The UDP proxy for Gully Studio game servers." src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/quilkin-light.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://gullystudio.xyz"><img src="https://img.shields.io/badge/gullystudio.xyz-1E8BFF?style=for-the-badge&labelColor=06121F&logo=googlechrome&logoColor=06121F" alt="Website"></a>
-  <a href="https://docs.gullylabs.xyz"><img src="https://img.shields.io/badge/Docs-07121F?style=for-the-badge&labelColor=06121F&logo=readthedocs&logoColor=1E8BFF" alt="Docs"></a>
-  <a href="https://discord.com/invite/tY2ErsNNBp"><img src="https://img.shields.io/badge/Discord-07121F?style=for-the-badge&labelColor=06121F&logo=discord&logoColor=5865F2" alt="Discord"></a>
-  <a href="https://x.com/Gully_Labs"><img src="https://img.shields.io/badge/@Gully__Labs-07121F?style=for-the-badge&labelColor=06121F&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://gullystudio.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/site-dark.svg"><img alt="Website: gullystudio.xyz" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/site-light.svg" height="40"></picture></a>
+  <a href="https://docs.gullystudio.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/docs-dark.svg"><img alt="Gully Studio docs" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/docs-light.svg" height="40"></picture></a>
+  <a href="https://github.com/gully-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/github-dark.svg"><img alt="Gully Labs on GitHub" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/studio/github-light.svg" height="40"></picture></a>
 </p>
 
-<p align="center"><sub>A Gully Studio fork of <a href="https://github.com/EmbarkStudios/quilkin">EmbarkStudios/quilkin</a>, maintained by <a href="https://gullylabs.xyz">Gully Labs</a>. It is used under its Apache-2.0 licence; the upstream LICENSE, copyright and attribution notices are kept unchanged. The upstream README follows below as published. Not affiliated with or endorsed by EmbarkStudios.</sub></p>
+<p align="center"><sub>A Gully Studio fork of <a href="https://github.com/EmbarkStudios/quilkin">EmbarkStudios/quilkin</a>, maintained by <a href="https://gullylabs.xyz">Gully Labs</a>. Used under its Apache-2.0 licence; the upstream LICENSE, copyright and attribution notices are kept unchanged. The upstream README follows below as published. Not affiliated with or endorsed by EmbarkStudios.</sub></p>
 
 ---
 <!-- gully-header:end -->
